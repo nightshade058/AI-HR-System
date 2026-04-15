@@ -68,3 +68,17 @@ Employee attendance automation
 Workplace mood analysis
 HR analytics & reporting
 Security & monitoring systems
+
+## ▶️ Run Project
+
+```bash
+pip install -r requirements.txt
+python main.py
+```
+
+## ⚠️ Note
+- Place sound file in `/assets`
+- Add faces in `/known_faces`
+
+## 👨‍💻 Author
+Dishari Singha
